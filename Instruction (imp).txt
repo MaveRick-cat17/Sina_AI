@@ -1,0 +1,175 @@
+🧠 
+
+An Intelligent Brain MRI Analysis System Using Deep Learning
+
+Sina AI is a Deep Learning-based Brain MRI Analysis System developed as a Diploma Engineering Final Year Project. The system uses a Convolutional Neural Network (CNN) to classify Brain MRI scans into four categories:
+
+- Glioma Tumor
+- Meningioma Tumor
+- Pituitary Tumor
+- No Tumor
+
+The application also provides prediction confidence scores and automatically generates a PDF report for each prediction.
+
+
+# Features
+
+- Brain MRI Classification using CNN
+- Interactive GUI Interface
+- Prediction Confidence Scores
+- Automatic PDF Report Generation
+- Image Preprocessing
+- Grad-CAM Visualization Support
+- Trained Deep Learning Model
+
+
+# Technologies Used
+
+- Python
+- TensorFlow / Keras
+- OpenCV
+- NumPy
+- Tkinter
+- Matplotlib
+- ReportLab
+- Scikit-learn
+
+
+# Project Structure
+
+Sina_Ai/
+│
+├── Assets/
+├── Models/
+├── Outputs/
+│
+├── dataset_loader.py
+├── preprocess.py
+├── train.py
+├── predict.py
+├── evaluate.py
+├── report.py
+├── Gui7.py
+├── main.py
+│
+├── Sina_Ai_Final.pdf
+└── README.md
+
+# Download Required Files
+
+Due to GitHub file size limitations, the Brain MRI Dataset and the trained CNN model are hosted separately.
+
+Brain MRI Dataset
+
+Download:
+
+<https://drive.google.com/drive/folders/145b-Uo0h-WD7PQo_gD18m8cCoKH22tbY?usp=sharing>
+
+After downloading:
+
+1. Extract **Datasets.zip**
+2. Place the extracted **Datasets** folder inside the project directory.
+
+The project structure should become:
+
+Sina_Ai/
+│
+├── Datasets/
+│     ├── Training/
+│     └── Testing/
+```
+
+---
+
+## Trained CNN Model
+
+Download:
+
+<https://drive.google.com/drive/folders/145b-Uo0h-WD7PQo_gD18m8cCoKH22tbY?usp=sharing>
+
+Place the downloaded file inside:
+Models/
+```
+
+Final structure:
+
+Models/
+└── brain_tumor_model.keras
+
+# Installation
+
+Install the required Python packages:
+
+bash
+pip install tensorflow opencv-python numpy matplotlib scikit-learn pillow reportlab
+
+
+or
+
+```bash
+pip install -r requirements.txt
+```
+
+(if a requirements.txt file is provided)
+
+---
+
+# How to Run
+
+Run the application using:
+
+```bash
+python Gui7.py
+```
+
+or
+
+```bash
+python main.py
+```
+
+(depending on your project entry point)
+
+---
+
+# How to Use
+
+1. Launch the application.
+2. Enter the patient details.
+3. Upload a Brain MRI image.
+4. Click **Predict**.
+5. Sina AI will:
+   - Preprocess the MRI image
+   - Run CNN classification
+   - Display the predicted disease
+   - Show confidence scores
+   - Generate a PDF report
+
+---
+
+# Output Classes
+
+The CNN model predicts one of the following classes:
+
+- Glioma
+- Meningioma
+- Pituitary
+- No Tumor
+
+---
+
+# Presentation
+
+The presentation slides used for this project are included:
+
+```
+Sina_Ai_Final.pdf
+```
+
+---
+
+Author
+
+Muhammad Ibrahim 
+
+Diploma Engineering in Electronics and Communications 
